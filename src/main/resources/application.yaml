@@ -1,3 +1,7 @@
+
+
 spring:
   application:
     name: java-springboot-boilerplate
+server:
+  port: 4000
