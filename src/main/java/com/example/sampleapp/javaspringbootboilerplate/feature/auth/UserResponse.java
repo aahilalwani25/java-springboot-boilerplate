@@ -1,4 +1,4 @@
-package com.example.sampleapp.javaspringbootboilerplate.feature.dtos.response;
+package com.example.sampleapp.javaspringbootboilerplate.feature.auth;
 
 import lombok.Builder;
 import lombok.Data;

@@ -1,5 +1,5 @@
-package com.example.sampleapp.javaspringbootboilerplate.feature.controller;
-import com.example.sampleapp.javaspringbootboilerplate.feature.dtos.response.UserResponse;
+package com.example.sampleapp.javaspringbootboilerplate.feature.auth.controller;
+import com.example.sampleapp.javaspringbootboilerplate.feature.auth.UserResponse;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
